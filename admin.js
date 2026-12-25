@@ -45,7 +45,7 @@ async function buka() {
 $('#masuk').onsubmit = e => {
   e.preventDefault();
   kerja(async () => {
-    cek(await db.auth.signInWithPassword({ email: $('#email').value.trim(), password: $('#password').value }));
+    cek(await db.auth.signInWithPassword({ email: EMAIL_ADMIN, password: $('#password').value }));
     await buka();
   });
 };
