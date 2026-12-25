@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin Juragan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h2>Admin Juragan</h2>
+  <p id="info" role="status"></p>
+  <form id="masuk">
+    <input id="email" type="email" placeholder="Email admin" required>
+    <input id="password" type="password" placeholder="Password" required>
+    <button>Masuk</button>
+  </form>
+  <div id="panel" hidden>
+    <button id="keluar">Keluar</button>
+    <form id="tambah">
+      <input id="foto" type="file" accept="image/*" required>
+      <input id="nama" placeholder="Nama akun" required>
+      <textarea id="deskripsi" rows="4" placeholder="Deskripsi" required></textarea>
+      <input id="harga" inputmode="numeric" placeholder="Harga, contoh 245000" required>
+      <button>Tambah akun</button>
+    </form>
+    <h2>Akun tersimpan</h2>
+    <div id="daftar"></div>
+  </div>
+  <p><a href="index.html">Lihat website</a></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

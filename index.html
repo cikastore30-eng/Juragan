@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juragan | Jual Beli Akun Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#">♛ JURAGAN</a><a href="admin.html">Admin</a></header>
+<main>
+  <section class="hero">
+    <h1>Juragan akun game</h1>
+    <p>Jual beli akun Mobile Legends dan game lainnya.</p>
+    <a class="btn" href="#katalog">Lihat akun</a>
+  </section>
+  <nav class="menu">
+    <a href="#katalog"><b>Beli akun</b>Lewat website</a>
+    <a data-wa="Halo Juragan, saya mau beli akun."><b>Beli akun</b>Lewat WhatsApp</a>
+    <a data-wa="Halo Juragan, saya mau jual akun."><b>Jual akun</b>Tawarkan akunmu</a>
+    <a data-wa="Halo Juragan, saya butuh bantuan."><b>Customer service</b>Tanya kami</a>
+  </nav>
+  <section id="katalog">
+    <h2>Daftar akun</h2>
+    <input id="cari" type="search" placeholder="Cari nama atau hero" aria-label="Cari akun">
+    <div class="dua">
+      <select id="harga" aria-label="Filter harga">
+        <option value="">Semua harga</option>
+        <option value="0-300000">Sampai Rp300 ribu</option>
+        <option value="300001-700000">Rp300–700 ribu</option>
+        <option value="700001-999999999">Di atas Rp700 ribu</option>
+      </select>
+      <select id="urut" aria-label="Urutkan">
+        <option value="baru">Terbaru</option>
+        <option value="murah">Termurah</option>
+        <option value="mahal">Termahal</option>
+      </select>
+    </div>
+    <p id="jumlah"></p>
+    <div id="grid"></div>
+  </section>
+</main>
+<a class="cs" data-wa="Halo Juragan, saya butuh bantuan.">Chat</a>
+<dialog id="detail"><img alt=""><h3></h3><p></p><strong></strong><a class="btn">Beli sekarang</a><form method="dialog"><button>Tutup</button></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

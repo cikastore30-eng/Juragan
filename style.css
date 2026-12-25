@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0}
+body{background:#160708;color:#fff;font:15px/1.5 system-ui,sans-serif;padding:12px}
+a{color:inherit;text-decoration:none;cursor:pointer}
+header,main{max-width:900px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border:1px solid #5a1c20;border-radius:40px;position:sticky;top:8px;background:#160708;z-index:2}
+.logo{font-weight:900;font-style:italic;font-size:22px;color:#ff2d35}
+.hero{margin:20px 0;padding:36px 20px;border:1px solid #a30f17;border-radius:14px;background:linear-gradient(125deg,#8d0c14,#2a0b0e 65%)}
+h1{font-size:30px;font-style:italic;line-height:1.15}
+.btn,button{display:inline-block;background:#c1121c;color:#fff;border:0;border-radius:8px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer}
+.hero .btn{margin-top:14px}
+.menu,#grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.menu a{background:#42090d;border:1px solid #6e151b;border-radius:10px;padding:18px}
+.menu b{display:block}
+h2{margin:30px 0 12px}
+input,select,textarea{width:100%;padding:11px;margin-bottom:8px;background:#260b0d;color:#fff;border:1px solid #5a1c20;border-radius:8px;font:inherit}
+.dua{display:flex;gap:8px}
+.kartu{background:#260b0d;border:1px solid #5a1c20;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.kartu img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.isi{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.isi strong{margin-top:auto;font-size:17px}
+.aksi{display:flex;gap:6px;flex-wrap:wrap}
+.aksi>*{flex:1;text-align:center;font-size:13px;padding:8px 4px}
+.sec{background:#120304}
+dialog{margin:auto;width:min(92vw,440px);max-height:90vh;padding:16px;background:#260b0d;color:#fff;border:1px solid #a30f17;border-radius:12px}
+dialog img{width:100%}
+dialog p{white-space:pre-wrap;margin:8px 0}
+dialog strong{display:block;margin-bottom:10px}
+dialog form{margin-top:10px}
+.cs{position:fixed;right:16px;bottom:16px;background:#c1121c;padding:14px;border-radius:50px;font-weight:700}
+@media(min-width:700px){#grid{grid-template-columns:repeat(3,1fr)}}
